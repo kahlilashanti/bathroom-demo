@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kahlil Ashanti 3D</title>
+    <script type="module" crossorigin src="/bathroom-demo/customer/assets/play-WS13hz1x.js"></script>
+    <link rel="modulepreload" crossorigin href="/bathroom-demo/customer/assets/three.core-Coiifux0.js">
+    <link rel="modulepreload" crossorigin href="/bathroom-demo/customer/assets/render-DooCeIc3.js">
+    <link rel="modulepreload" crossorigin href="/bathroom-demo/customer/assets/materials-oO7nfbRz.js">
+    <link rel="modulepreload" crossorigin href="/bathroom-demo/customer/assets/tagging-ZKfLr1Qk.js">
+    <link rel="stylesheet" crossorigin href="/bathroom-demo/customer/assets/play-EInJt00E.css">
+  </head>
+  <body>
+    <canvas id="scene" tabindex="0" aria-label="Room playground"></canvas>
+    <div id="loader"><div class="bar"><div class="fill"></div></div><p class="msg">Loading…</p></div>
+    <header id="play-toolbar" hidden>
+      <button id="pause">Stop <kbd>Esc</kbd></button>
+      <span id="room-name"></span>
+    </header>
+    <div id="crosshair" hidden aria-hidden="true"></div>
+    <div id="toast" role="status" hidden></div>
+    <div id="interaction" hidden><strong id="target-name"></strong><span id="action-hint"></span></div>
+    <div id="start" hidden>
+      <div class="card">
+        <h1 id="menu-title"></h1>
+        <p class="lead">Look around at eye level and move through the room.</p>
+        <div class="essentials">
+          <div><kbd>W A S D</kbd><span>Move (arrow keys work too)</span></div>
+          <div><kbd>Mouse</kbd><span>Look around</span></div>
+          <div><kbd>Shift</kbd><span>Hold to sprint</span></div>
+          <div><kbd>Space</kbd><span>Jump</span></div>
+          <div><kbd>C</kbd><span>Crouch</span></div>
+          <div><kbd>R</kbd><span>Return to the entrance</span></div>
+          <div><kbd>Esc</kbd><span>Pause</span></div>
+        </div>
+        <p id="lock-error" role="alert"></p>
+        <button id="go" class="primary">Walk around the room</button>
+        <p class="game-note">To stop, press Esc or click Stop. Click Walk around the room to continue.</p>
+        <p class="back"><a href="./">← Back</a></p>
+      </div>
+    </div>
+    <div id="stats" hidden></div>
+  </body>
+</html>
